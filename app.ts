@@ -1,0 +1,1 @@
+console.log("chao mung dao tien dat den voi node js");
